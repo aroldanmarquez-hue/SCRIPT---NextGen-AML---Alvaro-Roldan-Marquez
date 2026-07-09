@@ -17,7 +17,7 @@ personal real) que **están incluidos en este repositorio**:
    `/content/`, el código **no se ejecuta** (falla al cargar los datos).
 3. Pega y ejecuta **en orden** los 3 scripts (Script 1 → Script 2 → Script 3) en
    celdas sucesivas del mismo cuaderno. El Script 3 lanza también la coevolución de
-   5 rondas y genera el HTML final de 3 botones.
+   5 rondas y genera el HTML final.
 
 > Los nombres de los ficheros deben conservarse **exactamente** (con guiones bajos,
 > sin espacios): `Clientes_NextGen_Bank_y_asociados.xlsx` y `Paises_Bancos_Riesgo.xlsx`.
