@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.csv
+*.xlsx
+*.html
+*.png
+
+# Excepción: los 2 Excel del DATASET SINTÉTICO del TFM SÍ se versionan (son datos
+# sintéticos, sin información personal real, y son NECESARIOS para ejecutar el
+# proyecto). En Google Colab deben subirse a /content/ antes de ejecutar el código.
+!Paises_Bancos_Riesgo.xlsx
+!Clientes_NextGen_Bank_y_asociados.xlsx
